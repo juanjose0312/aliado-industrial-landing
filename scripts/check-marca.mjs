@@ -26,6 +26,12 @@ const reglas = [
   { nombre: '"oficial" (afiliación)', patron: /\boficial(es)?\b/gi },
   { nombre: '"representante" (afiliación)', patron: /\brepresentantes?\b/gi },
   { nombre: 'Dominio aliadoindustrial.com sin .co (es de otra empresa)', patron: /aliadoindustrial\.com(?!\.co)/gi },
+  {
+    nombre: 'Marca de un fabricante de bombas (no se muestran marcas de terceros)',
+    patron:
+      /\b(nash|welch|siemens|rietschle|masport|honda|gast|toyama|adixen|pfeiffer|gardner\s+denver|conde|interpump|tuthill|kinney|busch|leybold|sihi|cat\s+pumps|pompetravaini|delaval)\b/gi,
+  },
+  { nombre: '"marcas que trabajamos" / "estas marcas" (sugiere relación con fabricantes)', patron: /marcas que trabajamos|(estas|esas) marcas/gi },
 ];
 
 /**
@@ -35,7 +41,7 @@ const reglas = [
 const excepciones = [
   { archivo: 'src/config/site.ts', contiene: 'No somos distribuidores autorizados ni representantes de Vactor Manufacturing' },
   { archivo: 'src/pages/bombas-de-vacio.astro', contiene: "pregunta: '¿Son distribuidores autorizados?'" },
-  { archivo: 'src/pages/bombas-de-vacio.astro', contiene: 'no es distribuidor autorizado ni representante de ninguna de las marcas' },
+  { archivo: 'src/pages/bombas-de-vacio.astro', contiene: 'no es distribuidor autorizado ni representante de ningún fabricante de bombas de vacío' },
 ];
 
 async function* archivos(dir) {

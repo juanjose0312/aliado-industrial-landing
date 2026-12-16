@@ -120,7 +120,7 @@ PENDIENTES.md             ← datos por confirmar con el cliente
 
 ### Cambiar datos de la empresa
 
-Todo está en [`src/config/site.ts`](src/config/site.ts): teléfono, correo, NIT, horario, dirección, mensajes de WhatsApp, marcas, accesorios, testimonios y precio "desde". Un dato en `null` o una lista vacía hace que el bloque correspondiente **no se muestre**.
+Todo está en [`src/config/site.ts`](src/config/site.ts): teléfono, correo, NIT, horario, dirección, mensajes de WhatsApp, accesorios, testimonios y precio "desde". Un dato en `null` o una lista vacía hace que el bloque correspondiente **no se muestre**.
 
 Para publicar la dirección: confírmela y ponga `pendientes.direccion.falta = false`. Aparece en el pie y en la política, y el JSON-LD pasa a `LocalBusiness`.
 
@@ -131,7 +131,7 @@ Para publicar la dirección: confírmela y ponga `pendientes.direccion.falta = f
 La cuenta de Google Ads fue suspendida por "Prácticas comerciales inaceptables". Estas reglas están por encima de cualquier cambio de diseño o de texto:
 
 - "Vactor" es marca de Vactor Manufacturing. Escriba solo **"equipo tipo vactor"**, **"camión tipo vactor"** o **"minivactor"**. Nunca "Vactor" solo, nunca números de modelo y nunca logos de esa marca.
-- Las marcas de bombas van solo en la sección **Marcas** de `/bombas-de-vacio`, en texto o logos monocromo grises (nunca a color), siempre junto al aviso de no afiliación. Los logos están en `src/assets/marcas/` (nombre de archivo = nombre de la marca en minúsculas con guiones); las marcas sin logo se muestran en texto.
+- No muestre logos ni nombres de fabricantes de bombas en ninguna página (ni en texto, ni en el FAQ, ni en metadatos). Hable de "bombas de vacío de diferentes fabricantes" y pida al cliente la marca y el modelo por WhatsApp. "Precio directo de fábrica" va solo junto a los equipos que fabrica Aliado Industrial (equipos tipo vactor, minivactor y tanques), nunca junto a las bombas.
 - No use "distribuidor", "autorizado", "oficial" ni "representante" aplicados a la empresa, salvo en el aviso y en la pregunta frecuente que los niega.
 - No invente cifras, testimonios, clientes, certificaciones, precios ni tiempos de respuesta.
 - No mencione importación, hidroexcavación, hidrolavado, alta presión ni venta de camiones.

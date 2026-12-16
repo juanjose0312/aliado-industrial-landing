@@ -8,7 +8,6 @@ import Faq from '../components/Faq.astro';
 import CtaFinal from '../components/CtaFinal.astro';
 import BotonWhatsApp from '../components/BotonWhatsApp.astro';
 import AvisoNoAfiliacion from '../components/AvisoNoAfiliacion.astro';
-import CarruselMarcas from '../components/CarruselMarcas.astro';
 import Icono from '../components/Icono.astro';
 import BombaVacio from '../components/ilustraciones/BombaVacio.astro';
 import Vacuometro from '../components/ilustraciones/Vacuometro.astro';
@@ -34,7 +33,7 @@ const servicios = [
   },
   {
     titulo: 'Repuestos',
-    texto: 'Conseguimos repuestos para las marcas que trabajamos. Envíenos la marca y el modelo, o la foto de la placa.',
+    texto: 'Conseguimos repuestos para bombas de vacío de diferentes fabricantes. Envíenos la marca y el modelo, o la foto de la placa.',
     mensaje: wa.repuestos,
   },
   {
@@ -80,7 +79,7 @@ const preguntas = [
   },
   {
     pregunta: '¿Son distribuidores autorizados?',
-    respuesta: `No. ${site.razonSocial} no es distribuidor autorizado ni representante de ninguna de las marcas mencionadas en este sitio. Vendemos bombas y conseguimos repuestos de esas marcas como proveedor independiente.`,
+    respuesta: `No. ${site.razonSocial} no es distribuidor autorizado ni representante de ningún fabricante de bombas de vacío. Trabajamos como proveedor independiente.`,
   },
 ];
 ---
@@ -178,22 +177,19 @@ const preguntas = [
     </div>
   </section>
 
-  <!-- 5. Marcas -->
-  <section id="marcas" class="seccion-clara py-16 sm:py-24" aria-labelledby="titulo-marcas">
+  <!-- 5. Fabricantes -->
+  <section id="fabricantes" class="seccion-clara py-16 sm:py-24" aria-labelledby="titulo-fabricantes">
     <div class="contenedor">
       <div class="grid gap-5 lg:grid-cols-[1fr_1.6fr] lg:items-end lg:gap-16">
         <div>
-          <p class="antetitulo text-rojo-oscuro">Marcas</p>
-          <h2 id="titulo-marcas" class="titulo-display mt-3 text-4xl sm:text-5xl lg:text-6xl">Marcas que trabajamos</h2>
+          <p class="antetitulo text-rojo-oscuro">Fabricantes</p>
+          <h2 id="titulo-fabricantes" class="titulo-display mt-3 text-4xl sm:text-5xl lg:text-6xl">Bombas de diferentes fabricantes</h2>
         </div>
         <p class="max-w-md text-lg text-tinta-suave">
-          Vendemos bombas y conseguimos repuestos de estas marcas. ¿La suya no está en la lista? Escríbanos con la marca y el modelo.
+          Mantenimiento y repuestos para bombas de vacío de diferentes fabricantes. Consúltenos por su equipo con la marca y el modelo.
         </p>
       </div>
-      <div class="mt-10 border-y border-tinta/20 py-8">
-        <CarruselMarcas />
-      </div>
-      <div class="mt-6 max-w-3xl border-l-4 border-tinta pl-4 text-tinta-suave">
+      <div class="mt-10 max-w-3xl border-l-4 border-tinta pl-4 text-tinta-suave">
         <AvisoNoAfiliacion />
       </div>
     </div>
@@ -222,7 +218,7 @@ const preguntas = [
   <!-- 7. Banda cruzada -->
   <BandaCruzada
     frase="¿Necesita un equipo tipo vactor o un tanque de vacío?"
-    detalle={`Los fabricamos de ${rango.L[0]} a ${rango.L[1]} litros, en ${equipos.diasFabricacion} días hábiles y con garantía de ${equipos.garantia}. Precio directo de fábrica.`}
+    detalle={`Los fabricamos de ${rango.L[0]} a ${rango.L[1]} litros, en ${equipos.diasFabricacion} días hábiles y con garantía de ${equipos.garantia}.`}
     href={rutas.equipos}
     textoBoton="Ver equipos tipo vactor y tanques"
   >

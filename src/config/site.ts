@@ -47,9 +47,9 @@ export const redes = {
   facebook: 'https://www.facebook.com/aliadoindustrial/',
 } as const;
 
-/** Texto exacto exigido. Se muestra en el pie de las dos landings y bajo la lista de marcas. */
+/** Texto exacto exigido. Se muestra en el pie de las dos landings y en la sección de fabricantes de /bombas-de-vacio. */
 export const avisoNoAfiliacion =
-  'Aliado Industrial S.A.S. diseña y fabrica sus propios equipos. "Vactor" se usa como término genérico del sector. No somos distribuidores autorizados ni representantes de Vactor Manufacturing ni de los fabricantes de bombas mencionados en este sitio. Las marcas citadas pertenecen a sus respectivos dueños.';
+  'Aliado Industrial S.A.S. diseña y fabrica sus propios equipos. "Vactor" se usa como término genérico del sector. No somos distribuidores autorizados ni representantes de Vactor Manufacturing ni de ningún fabricante de bombas de vacío. Las marcas citadas pertenecen a sus respectivos dueños.';
 
 export const textoConsentimiento =
   'Autorizo a Aliado Industrial S.A.S. a tratar mis datos para responder esta solicitud, según su Política de tratamiento de datos.';
@@ -170,28 +170,6 @@ export const equipos = {
   garantia: '1 año',
   garantiaDetalle: '1 año, excepto daños por mal uso',
 } as const;
-
-export const marcasBombas = [
-  'Nash',
-  'Welch',
-  'Siemens',
-  'Elmo Rietschle',
-  'Masport',
-  'Honda',
-  'Gast',
-  'Toyama',
-  'adixen (Pfeiffer Vacuum)',
-  'Gardner Denver',
-  'Conde',
-  'Interpump',
-  'Tuthill (Kinney)',
-  'Busch',
-  'Leybold',
-  'SIHI',
-  'Cat Pumps',
-  'Pompetravaini',
-  'DeLaval',
-] as const;
 
 export const accesorios = [
   'Acoples rápidos tipo camlock',
