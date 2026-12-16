@@ -32,9 +32,9 @@ export const contacto = {
   /** Número para wa.me (sin + ni espacios) */
   whatsapp: '573239544906',
   correo: 'orma.aliado@gmail.com',
-  /** Dirección del brochure. Se muestra solo cuando pendientes.direccion.falta sea false. */
+  /** Dirección principal del RUT (actualizado nov 2026). Se muestra solo cuando pendientes.direccion.falta sea false. */
   direccion: {
-    calle: 'Diagonal 59 I # 37-46 Sur',
+    calle: 'Calle 45A Sur # 72-68',
     ciudad: 'Bogotá',
     region: 'Bogotá D.C.',
     pais: 'CO',
@@ -135,7 +135,7 @@ export const pendientes: Record<string, Pendiente> = {
     mientrasTanto: 'No se muestra horario',
   },
   direccion: {
-    falta: true,
+    falta: false,
     obligatorio: true,
     descripcion: 'Confirmar dirección (¿vigente?, ¿es el taller?, ¿reciben visitas?) y perfil de Google Maps',
     dondeSeUsa: 'Pie, política de datos y JSON-LD (pasa a LocalBusiness)',

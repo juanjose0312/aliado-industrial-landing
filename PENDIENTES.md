@@ -11,9 +11,9 @@ Los datos de contacto y de empresa se cambian en un solo lugar: [`src/config/sit
 | Dato | Dónde se usa | Mientras tanto | Cómo completarlo |
 |---|---|---|---|
 | **NIT** | Política de datos (responsable) y pie de página | La línea del NIT no se muestra | `site.nit` en `site.ts` |
-| **Dirección**: ¿sigue vigente Diagonal 59 I # 37-46 Sur? ¿Es el taller? ¿Reciben visitas? ¿Tienen perfil en Google Maps? | Pie, política de datos y JSON-LD | Solo se muestra "Bogotá, Colombia" y el JSON-LD es `Organization` | Si se confirma: `pendientes.direccion.falta = false`. La dirección aparece en el pie y en la política, y el JSON-LD pasa a `LocalBusiness`. |
+| **Dirección**: resuelto (dic 2026). Se usa la dirección principal del RUT, Calle 45A Sur # 72-68. El RUT también lista un establecimiento en Calle 74C Sur # 14A-29; falta confirmar si el local de la Diagonal 59 I # 37-46 Sur sigue abierto | Pie, política de datos y JSON-LD | Ya se muestra; el JSON-LD es `LocalBusiness` | Para cambiarla: `contacto.direccion` en `site.ts` |
 
-> Indicio a favor: en varias fotos la fachada tiene el número **37-46** y el letrero de Aliado Industrial. Aun así, falta la confirmación del cliente.
+> En varias fotos la fachada tiene el número **37-46** y el letrero de Aliado Industrial, pero esa dirección no aparece en el RUT.
 
 ## 2. Datos de la empresa
 
