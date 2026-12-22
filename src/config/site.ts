@@ -18,7 +18,7 @@ export const site = {
   ciudad: 'Bogotá',
   pais: 'Colombia',
   /** Número de identificación tributaria. null = no se muestra. */
-  nit: null as string | null,
+  nit: '901389424-8' as string | null,
   /** Años de experiencia confirmados por el cliente (el brochure dice otra cifra; ver PENDIENTES.md). */
   aniosExperiencia: 16,
 } as const;
