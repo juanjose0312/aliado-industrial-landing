@@ -14,10 +14,10 @@ const EXTENSIONES = ['.astro', '.ts', '.js', '.mjs', '.css', '.md', '.mdx', '.js
 
 const reglas = [
   {
-    nombre: '"vactor" sin "tipo" delante (use "equipo tipo vactor" o "minivactor")',
-    // \b evita "minivactor"; se descarta si lo antecede "tipo " o "tipo-".
-    patron: /\bvactor\b/gi,
-    permitido: (linea, i) => /tipo[\s-]+$/i.test(linea.slice(Math.max(0, i - 6), i)),
+    nombre: '"vactor" o "minivactor" en texto visible (es marca de Vactor Manufacturing; use "equipo de succión")',
+    // Solo se permiten identificadores internos: tipoVactor, tipo-vactor, fotos.minivactor, claves "minivactor:" y valores del formulario.
+    patron: /(mini)?vactor/gi,
+    permitido: (linea, i) => /[\w.-]$/.test(linea.slice(0, i)) || /^(mini)?vactor\s*:/i.test(linea.slice(i)) || /valor:\s*'$/.test(linea.slice(0, i)),
   },
   { nombre: 'Número de modelo de otra marca (2100 / 2110)', patron: /2100|2110/g },
   { nombre: '"importad…" (importación no confirmada)', patron: /importad/gi },
@@ -39,7 +39,7 @@ const reglas = [
  * el aviso de no afiliación y la pregunta frecuente de distribuidores.
  */
 const excepciones = [
-  { archivo: 'src/config/site.ts', contiene: 'No somos distribuidores autorizados ni representantes de Vactor Manufacturing' },
+  { archivo: 'src/config/site.ts', contiene: 'No somos distribuidores autorizados ni representantes de ningún fabricante de equipos de succión' },
   { archivo: 'src/pages/bombas-de-vacio.astro', contiene: "pregunta: '¿Son distribuidores autorizados?'" },
   { archivo: 'src/pages/bombas-de-vacio.astro', contiene: 'no es distribuidor autorizado ni representante de ningún fabricante de bombas de vacío' },
 ];

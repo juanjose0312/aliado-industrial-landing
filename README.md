@@ -4,7 +4,7 @@ Dos landings para las campañas de Google Ads de **Aliado Industrial S.A.S.** (B
 
 | Ruta | Campaña |
 |---|---|
-| `/` | Equipos tipo vactor, minivactor y tanques de vacío |
+| `/` | Equipos de succión, equipos compactos y tanques de vacío |
 | `/bombas-de-vacio` | Venta, mantenimiento y repuestos de bombas de vacío |
 | `/politica-de-datos` | Política de tratamiento de datos (Ley 1581 de 2012) |
 | `/api/lead` | Endpoint del formulario (POST → Google Sheets) |
@@ -130,7 +130,7 @@ Para publicar la dirección: confírmela y ponga `pendientes.direccion.falta = f
 
 La cuenta de Google Ads fue suspendida por "Prácticas comerciales inaceptables". Estas reglas están por encima de cualquier cambio de diseño o de texto:
 
-- "Vactor" es marca de Vactor Manufacturing. Escriba solo **"equipo tipo vactor"**, **"camión tipo vactor"** o **"minivactor"**. Nunca "Vactor" solo, nunca números de modelo y nunca logos de esa marca.
+- "Vactor" es marca de Vactor Manufacturing. No la use en ningún texto visible, ni como "tipo vactor" ni como "minivactor": escriba **"equipo de succión"**, **"camión de succión"** o **"equipo compacto"**. Nunca números de modelo ni logos de esa marca.
 - No muestre logos ni nombres de fabricantes de bombas en ninguna página (ni en texto, ni en el FAQ, ni en metadatos). Hable de "bombas de vacío de diferentes fabricantes" y pida al cliente la marca y el modelo por WhatsApp. "Precio directo de fábrica" va solo junto a los equipos que fabrica Aliado Industrial (equipos tipo vactor, minivactor y tanques), nunca junto a las bombas.
 - No use "distribuidor", "autorizado", "oficial" ni "representante" aplicados a la empresa, salvo en el aviso y en la pregunta frecuente que los niega.
 - No invente cifras, testimonios, clientes, certificaciones, precios ni tiempos de respuesta.

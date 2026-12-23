@@ -49,7 +49,7 @@ export const redes = {
 
 /** Texto exacto exigido. Se muestra en el pie de las dos landings y en la sección de fabricantes de /bombas-de-vacio. */
 export const avisoNoAfiliacion =
-  'Aliado Industrial S.A.S. diseña y fabrica sus propios equipos. "Vactor" se usa como término genérico del sector. No somos distribuidores autorizados ni representantes de Vactor Manufacturing ni de ningún fabricante de bombas de vacío. Las marcas citadas pertenecen a sus respectivos dueños.';
+  'Aliado Industrial S.A.S. diseña y fabrica sus propios equipos. No somos distribuidores autorizados ni representantes de ningún fabricante de equipos de succión ni de bombas de vacío. Cualquier marca mencionada pertenece a su respectivo dueño.';
 
 export const textoConsentimiento =
   'Autorizo a Aliado Industrial S.A.S. a tratar mis datos para responder esta solicitud, según su Política de tratamiento de datos.';
@@ -74,12 +74,12 @@ const intro = 'Hola, vengo de su página web.';
 /** Mensajes prellenados de WhatsApp por página y botón. */
 export const mensajesWA = {
   equipos: {
-    general: `${intro} Quiero cotizar un equipo tipo vactor.`,
-    tipoVactor: `${intro} Quiero cotizar un equipo tipo vactor.`,
-    minivactor: `${intro} Quiero cotizar un minivactor.`,
+    general: `${intro} Quiero cotizar un equipo de succión.`,
+    tipoVactor: `${intro} Quiero cotizar un equipo de succión.`,
+    minivactor: `${intro} Quiero cotizar un equipo de succión compacto.`,
     tanque: `${intro} Quiero cotizar un tanque de vacío.`,
-    ficha: `${intro} Quiero cotizar un equipo tipo vactor. La capacidad que necesito es:`,
-    sinCamion: `${intro} Quiero cotizar un equipo tipo vactor y necesito ayuda para conseguir el camión.`,
+    ficha: `${intro} Quiero cotizar un equipo de succión. La capacidad que necesito es:`,
+    sinCamion: `${intro} Quiero cotizar un equipo de succión y necesito ayuda para conseguir el camión.`,
   },
   bombas: {
     general: `${intro} Necesito información sobre bombas de vacío.`,

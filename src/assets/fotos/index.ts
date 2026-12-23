@@ -36,14 +36,14 @@ export type Foto = {
 export const fotos = {
   hero: {
     src: equipoAzulPerfil,
-    alt: 'Equipo tipo vactor azul y blanco fabricado por Aliado Industrial, montado sobre camión, visto de perfil',
-    pie: 'Equipo tipo vactor terminado',
+    alt: 'Equipo de succión azul y blanco fabricado por Aliado Industrial, montado sobre camión, visto de perfil',
+    pie: 'Equipo de succión terminado',
     estado: 'terminado',
   },
   tipoVactor: {
     src: equipoVerdePerfil,
-    alt: 'Camión tipo vactor con tanque de vacío verde y blanco, visto de perfil en la calle',
-    pie: 'Equipo tipo vactor sobre camión',
+    alt: 'Camión de succión con tanque de vacío verde y blanco, visto de perfil en la calle',
+    pie: 'Equipo de succión sobre camión',
     estado: 'terminado',
   },
   minivactor: {
@@ -83,8 +83,8 @@ export const galeria: Foto[] = [
   fotos.bandaEquipos,
   {
     src: equipoAzulLateral,
-    alt: 'Equipo tipo vactor azul y blanco con escalera y mangueras de succión',
-    pie: 'Equipo tipo vactor con mangueras de succión',
+    alt: 'Equipo de succión azul y blanco con escalera y mangueras de succión',
+    pie: 'Equipo de succión con sus mangueras',
     estado: 'terminado',
   },
   {
@@ -95,7 +95,7 @@ export const galeria: Foto[] = [
   },
   {
     src: equipoVerdeEntrega,
-    alt: 'Equipo tipo vactor verde y blanco estacionado, listo para entrega',
+    alt: 'Equipo de succión verde y blanco estacionado, listo para entrega',
     pie: 'Listo para entrega',
     estado: 'terminado',
   },
@@ -107,7 +107,7 @@ export const galeria: Foto[] = [
   },
   {
     src: equipoVerdeNoche,
-    alt: 'Camión tipo vactor verde y blanco con luces de seguridad encendidas, de noche',
+    alt: 'Camión de succión verde y blanco con luces de seguridad encendidas, de noche',
     pie: 'Entrega nocturna',
     estado: 'terminado',
   },

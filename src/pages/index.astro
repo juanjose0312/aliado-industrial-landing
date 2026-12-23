@@ -76,8 +76,8 @@ const preguntas = [
 ];
 ---
 <Base
-  titulo="Equipos tipo vactor, minivactor y tanques de vacío | Aliado Industrial"
-  descripcion={`Fabricamos equipos tipo vactor, minivactor y tanques de vacío de ${capacidadTexto}. Precio directo de fábrica, ${equipos.diasFabricacion} días hábiles y garantía de ${equipos.garantia}.`}
+  titulo="Equipos de succión y tanques de vacío | Aliado Industrial"
+  descripcion={`Fabricamos equipos de succión, equipos compactos y tanques de vacío de ${capacidadTexto}. Precio directo de fábrica, ${equipos.diasFabricacion} días hábiles y garantía de ${equipos.garantia}.`}
   pagina="equipos"
   mensajeWA={wa.general}
   og="/og/equipos.jpg"
@@ -94,10 +94,10 @@ const preguntas = [
     ]}
   >
     <Fragment slot="titulo">
-      Fabricamos su <span class="text-rojo-claro">equipo tipo vactor</span> a precio de fábrica
+      Fabricamos su <span class="text-rojo-claro">equipo de succión</span> a precio de fábrica
     </Fragment>
     <p slot="parrafo">
-      Diseñamos y fabricamos su camión tipo vactor, minivactor o tanque de vacío de {capacidadTexto} para pozos sépticos, trampas de grasa y residuos petroleros. Usted le compra directo al fabricante, sin intermediarios.
+      Diseñamos y fabricamos su camión de succión, equipo compacto o tanque de vacío de {capacidadTexto} para pozos sépticos, trampas de grasa y residuos petroleros. Usted le compra directo al fabricante, sin intermediarios.
     </p>
     <div slot="media" class="relative">
       <Picture
@@ -155,11 +155,11 @@ const preguntas = [
           <Image src={fotos.tipoVactor.src} alt={fotos.tipoVactor.alt} widths={[480, 720, 960, 1280]} sizes="(min-width: 1024px) 58vw, 100vw" class="aspect-[16/9] w-full object-cover lg:aspect-auto lg:min-h-0 lg:flex-1" />
           <div class="p-6 sm:p-8">
             <p class="font-mono text-sm text-rojo-claro">01</p>
-            <h3 class="titulo-display mt-2 text-4xl sm:text-5xl">Equipo tipo vactor</h3>
+            <h3 class="titulo-display mt-2 text-4xl sm:text-5xl">Equipo de succión</h3>
             <p class="mt-3 max-w-xl text-lg text-acero-200">
               Equipo de succión por vacío montado sobre camión. Lo diseñamos según el tipo de residuo, la capacidad que necesita y el camión que usted tenga.
             </p>
-            <BotonWhatsApp mensaje={wa.tipoVactor} origen="tarjeta-tipo-vactor" texto="Cotizar equipo tipo vactor" clase="mt-6" />
+            <BotonWhatsApp mensaje={wa.tipoVactor} origen="tarjeta-tipo-vactor" texto="Cotizar equipo de succión" clase="mt-6" />
           </div>
         </article>
 
@@ -167,9 +167,9 @@ const preguntas = [
           <Image src={fotos.minivactor.src} alt={fotos.minivactor.alt} widths={[400, 640, 800]} sizes="(min-width: 1024px) 20vw, (min-width: 640px) 45vw, 100vw" class="aspect-[16/10] h-full w-full object-cover sm:aspect-auto" />
           <div class="p-6">
             <p class="font-mono text-sm text-rojo-claro">02</p>
-            <h3 class="titulo-display mt-2 text-4xl">Minivactor</h3>
-            <p class="mt-3 text-acero-200">La versión compacta del equipo tipo vactor.</p>
-            <BotonWhatsApp mensaje={wa.minivactor} origen="tarjeta-minivactor" texto="Cotizar minivactor" variante="secundario" clase="mt-5" />
+            <h3 class="titulo-display mt-2 text-4xl">Equipo compacto</h3>
+            <p class="mt-3 text-acero-200">La versión compacta del equipo de succión.</p>
+            <BotonWhatsApp mensaje={wa.minivactor} origen="tarjeta-minivactor" texto="Cotizar equipo compacto" variante="secundario" clase="mt-5" />
           </div>
         </article>
 

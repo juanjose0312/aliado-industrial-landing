@@ -57,7 +57,7 @@ const bombaSvg = `
 
 const plantillas = {
   equipos: {
-    titulo: 'Fabricamos su <em>equipo tipo vactor</em> a precio de fábrica',
+    titulo: 'Fabricamos su <em>equipo de succión</em> a precio de fábrica',
     media: `<img src="data:image/jpeg;base64,${await base64('src/assets/fotos/equipo-azul-perfil.jpg')}">`,
     datos: [
       [`${equipos.diasFabricacion} días hábiles`, 'Fabricación'],
