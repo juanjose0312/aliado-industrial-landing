@@ -6,8 +6,8 @@
 export type Pagina = 'equipos' | 'bombas';
 
 export const opcionesTipoEquipo = [
-  { valor: 'tipo-vactor', etiqueta: 'Equipo de succión' },
-  { valor: 'minivactor', etiqueta: 'Equipo de succión compacto' },
+  { valor: 'equipo-succion', etiqueta: 'Equipo de succión' },
+  { valor: 'equipo-compacto', etiqueta: 'Equipo de succión compacto' },
   { valor: 'tanque', etiqueta: 'Tanque de vacío' },
   { valor: 'no-seguro', etiqueta: 'No estoy seguro' },
 ] as const;
